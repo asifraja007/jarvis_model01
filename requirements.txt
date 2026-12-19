@@ -1,0 +1,9 @@
+customtkinter>=5.2,<6
+requests>=2.32,<3
+python-dotenv>=1,<2
+psutil>=6,<8
+SpeechRecognition[audio]>=3.12,<4
+pyttsx3>=2.98,<3
+PyAutoGUI>=0.9.54,<1
+PyMuPDF>=1.25,<2
+edge-tts>=7.2,<8
